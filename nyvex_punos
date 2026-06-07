@@ -1,0 +1,62 @@
+   item
+
+['punch'] = {
+		label = 'Puño de Electricidad ',
+		weight = 500,
+		stack = false,
+	},
+	['punch2'] = {
+		label = 'Puño de Fuego',
+		weight = 500,
+		stack = false,
+	},
+	['punch3'] = {
+		label = 'Puño',
+		weight = 500,
+		stack = false,
+		
+	
+	},
+	['punch4'] = {
+		label = 'Puño de Dinero',
+		weight = 500,
+		stack = false,
+		
+	
+	},
+	['punch5'] = {
+		label = 'Puño de Caos',
+		weight = 500,
+		stack = false,
+		
+	
+	},
+	['punch6'] = {
+		label = 'Puño de Trueno',
+		weight = 500,
+		stack = false,
+		
+	
+	},
+	['punch7'] = {
+		label = 'Puño Galactico',
+		weight = 500,
+		stack = false,
+		
+	
+	},
+	['punch8'] = {
+		label = 'Puño Infernal',
+		weight = 500,
+		stack = false,
+		
+	
+	},
+	['punch9'] = {
+		label = 'Punch Flores',
+		weight = 500,
+		stack = false,
+		
+	
+	},
+
